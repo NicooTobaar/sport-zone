@@ -1,0 +1,50 @@
+/* ===== GOOGLE FONTS: Bebas Neue + Barlow ===== */
+:root {
+  --color-bg: #0a0a0a;
+  --color-surface: #131313;
+  --color-card: #1a1a1a;
+  --color-accent: #e8ff00;
+  --color-accent2: #ff4500;
+  --color-text: #f0f0f0;
+  --color-muted: #888;
+  --color-border: #2a2a2a;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Barlow', sans-serif;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.5);
+  --shadow-navbar: 0 2px 20px rgba(0, 0, 0, 0.8);
+  --radius: 8px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}

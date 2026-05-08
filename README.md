@@ -4,7 +4,7 @@
 > Universidad Católica del Maule – Ingeniería Civil Informática
 
 ## 🚀 Demo en Vivo
-[Ver en Vercel](https://sport-zone.vercel.app) ← *(actualizar con tu URL real)*
+https://sport-zone-mdhb.vercel.app/
 
 ## 🛠️ Tecnologías
 - **React 18** + **Vite**
